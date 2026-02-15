@@ -1,0 +1,14 @@
+D:\PythonStuff\Personnel_Manager\bin\Debug\net10.0\Personnel_Manager.exe
+D:\PythonStuff\Personnel_Manager\bin\Debug\net10.0\Personnel_Manager.deps.json
+D:\PythonStuff\Personnel_Manager\bin\Debug\net10.0\Personnel_Manager.runtimeconfig.json
+D:\PythonStuff\Personnel_Manager\bin\Debug\net10.0\Personnel_Manager.dll
+D:\PythonStuff\Personnel_Manager\bin\Debug\net10.0\Personnel_Manager.pdb
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\Personnel_Manager.GeneratedMSBuildEditorConfig.editorconfig
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\Personnel_Manager.AssemblyInfoInputs.cache
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\Personnel_Manager.AssemblyInfo.cs
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\Personnel_Manager.csproj.CoreCompileInputs.cache
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\Personnel_Manager.dll
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\refint\Personnel_Manager.dll
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\Personnel_Manager.pdb
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\Personnel_Manager.genruntimeconfig.cache
+D:\PythonStuff\Personnel_Manager\obj\Debug\net10.0\ref\Personnel_Manager.dll
